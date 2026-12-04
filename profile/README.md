@@ -16,8 +16,8 @@ decoder, 4K HEVC and Dolby Vision included. No Chromium, no JavaScript, no web v
 | Repository | What it is |
 | --- | --- |
 | [plyn](https://github.com/plyn-tv/plyn) | The app: source, releases, issues and discussions. Start here. |
-| [plx-native-nightly](https://github.com/plyn-tv/plx-native-nightly) | Nightly builds from `main`. Untested on a TV; report problems in `plyn`. |
-| [plxnative-huds](https://github.com/plyn-tv/plxnative-huds) | The signed registry of player HUD layouts, and how to author one. |
+| [plyn-nightly](https://github.com/plyn-tv/plyn-nightly) | Nightly builds from `main`. Untested on a TV; report problems in `plyn`. |
+| [plyn-huds](https://github.com/plyn-tv/plyn-huds) | The signed registry of player HUD layouts, and how to author one. |
 
 ## Getting help
 
